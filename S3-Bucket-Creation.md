@@ -24,7 +24,6 @@ Step 2: Enable Static Website Hosting
 (Optional) Set the Error Document (e.g., error.html).
 7.Click Save Changes.
 ![](https://res.cloudinary.com/dkywed6i2/image/upload/v1741252563/Screenshot_2025-03-06_at_12.17.43_AM_r835uh.png)
-![](https://res.cloudinary.com/dkywed6i2/image/upload/v1741252562/Screenshot_2025-03-06_at_12.15.43_AM_n1wsqm.png)
 ![](https://res.cloudinary.com/dkywed6i2/image/upload/v1741252564/Screenshot_2025-03-06_at_12.17.48_AM_mkmqcj.png)
 ![](https://res.cloudinary.com/dkywed6i2/image/upload/v1741252566/Screenshot_2025-03-06_at_12.18.00_AM_kemum3.png)
 ![](https://res.cloudinary.com/dkywed6i2/image/upload/v1741252566/Screenshot_2025-03-06_at_12.18.18_AM_ygvn7a.png)
