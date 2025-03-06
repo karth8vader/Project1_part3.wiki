@@ -12,7 +12,6 @@ Bucket owner enforced
 7.Click Create bucket.
 ![](https://res.cloudinary.com/dkywed6i2/image/upload/v1741252562/Screenshot_2025-03-06_at_12.15.06_AM_s5yvtf.png)
 ![](https://res.cloudinary.com/dkywed6i2/image/upload/v1741252560/Screenshot_2025-03-06_at_12.15.36_AM_iwzvuh.png)
-![](https://res.cloudinary.com/dkywed6i2/image/upload/v1741252562/Screenshot_2025-03-06_at_12.15.06_AM_s5yvtf.png)
 ![](https://res.cloudinary.com/dkywed6i2/image/upload/v1741252562/Screenshot_2025-03-06_at_12.17.11_AM_yel8vt.png)
 
 Step 2: Enable Static Website Hosting
