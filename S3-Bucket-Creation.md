@@ -6,13 +6,14 @@ Step 1: Create an S3 Bucket
 3.Enter a unique Bucket Name (e.g., cs651-project1-part3-march6-2025-karthik).
 4.Choose the AWS Region (e.g., US East (N. Virginia) us-east-1).
 5.Under Object Ownership, select:
-ACLs disabled (recommended)
+ACLs enabled
 Bucket owner enforced
 6.Block Public Access Settings: Uncheck Block all public access (if hosting a public website).
 7.Click Create bucket.
 ![](https://res.cloudinary.com/dkywed6i2/image/upload/v1741252562/Screenshot_2025-03-06_at_12.15.06_AM_s5yvtf.png)
 ![](https://res.cloudinary.com/dkywed6i2/image/upload/v1741252560/Screenshot_2025-03-06_at_12.15.36_AM_iwzvuh.png)
 ![](https://res.cloudinary.com/dkywed6i2/image/upload/v1741252562/Screenshot_2025-03-06_at_12.17.11_AM_yel8vt.png)
+
 
 Step 2: Enable Static Website Hosting
 1.Open the newly created S3 bucket.
