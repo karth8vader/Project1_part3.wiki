@@ -51,7 +51,7 @@ Step 3: Configure Bucket Policy for Public Access
   ]
 }
 4.Click Save changes.
-![](https://res.cloudinary.com/dkywed6i2/image/upload/v1741252567/Screenshot_2025-03-06_at_12.24.03_AM_znjwe7.png)
+
 ![](https://res.cloudinary.com/dkywed6i2/image/upload/v1741252565/Screenshot_2025-03-06_at_12.20.12_AM_yxmu6a.png)
 
 Step 4: Upload Files to S3 Bucket
